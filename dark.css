@@ -1,0 +1,30 @@
+.dark{
+    background: #111827;
+    color: #fff;
+}
+.dark section{
+    background: #111827;
+}
+.dark .feature-card,
+.dark .team-card,
+.dark .price-card,
+.dark .testimonial-card{
+    background: #1f2937;
+    color: #fff;
+}
+
+.dark h1,
+.dark h2,
+.dark h3,
+.dark p,
+.dark a,
+.dark li{
+    color: #fff;
+}
+
+.dark .navbar{
+    background: #111827;
+}
+.dark .footer{
+    background: #0f172a;
+}
